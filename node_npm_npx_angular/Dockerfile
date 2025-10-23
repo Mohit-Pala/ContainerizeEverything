@@ -1,0 +1,10 @@
+FROM node:20-alpine
+
+WORKDIR /app
+
+RUN npm install -g @angular/cli
+
+EXPOSE 4200
+
+CMD ["tail", "-f", "/dev/null"]
+
